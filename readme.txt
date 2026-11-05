@@ -85,33 +85,43 @@ are not left wondering why your changes seem to have no effect.
 **Validation.** After each save, the plugin asks the Green Web Foundation's
 hosted validator to check your domain. Their validator fetches your live
 `carbon.txt` from the web, so this needs a publicly reachable site. Local
-and staging domains are skipped. A domain that passes is registered in your
-Green Web Foundation dashboard. No key or setup is required, and validation
-can be switched off from the settings screen. See "External validation"
-below for exactly what is sent.
+and staging domains are skipped. No key or setup is required, and validation
+can be switched off from the settings screen. See "External services"
+below for exactly what is sent, and where.
 
 **Removing the plugin.** Deactivating keeps your disclosures and settings.
 Deleting the plugin removes them, so the plugin offers to copy or download
 your file first.
 
-== External validation ==
+== External services ==
 
-When saving changes to your carbon.txt file, if the "Validate with Green
-Web Foundation after saving" option is checked, the plugin submits the
-fully-qualified domain name of your WordPress site to the carbon.txt
-validator API (https://carbon-txt-api.greenweb.org/), operated by The Green
-Web Foundation, on save.
+This plugin connects to the carbon.txt validator API operated by The Green
+Web Foundation, to check that the carbon.txt file your site publishes can be
+read from the public web. That check is the only thing it is used for.
 
-We do this for two reasons. First, by ensuring the external validator can
-read and parse your carbon.txt file, we make sure it is visible to anyone
-who might want to access it, and that no firewall, CAPTCHA or CDN prevents
-access to it. Secondly, it allows us to monitor aggregate usage of the
-plugin and the carbon.txt standard, for future improvements, and to track
-our progress in making the web fossil-fuel free. Only your domain name is
-sent as part of this process, and no personally identifying information is
-transmitted or retained.
+**What is sent.** Your site's fully-qualified domain name — for example
+`example.com` — together with the shared API key that identifies this
+plugin. No file contents, no page content, no visitor or user data, and
+nothing that identifies you.
 
-If you want to opt out, uncheck the validation checkbox before saving.
+**When.** Once per save of this plugin's settings, and only while the
+"Validate with the Green Web Foundation after saving" option is ticked. It
+is skipped on domains that are not publicly reachable, such as local and
+staging sites. Untick it in the settings and nothing is sent.
+
+**Where.** From your WordPress server, over HTTPS, to
+https://carbon-txt-api.greenweb.org/. The validator then fetches
+`https://your-domain/carbon.txt` itself, which is why a passing result tells
+you the file is publicly readable rather than blocked by a firewall, CAPTCHA
+or CDN. The Green Web Foundation also uses the aggregate results to measure
+adoption of the carbon.txt standard.
+
+This service is provided by The Green Web Foundation:
+
+* Terms of use and API usage conditions:
+  https://developers.thegreenwebfoundation.org/api/carbon-txt/overview/
+* Privacy policy: https://www.thegreenwebfoundation.org/privacy-statement/
+* Service documentation: https://developers.thegreenwebfoundation.org/api/carbon-txt/
 
 == Frequently Asked Questions ==
 
@@ -147,11 +157,12 @@ The admin app's source lives in `src/`. Build it with:
 
 = 0.5 =
 * Rename the plugin to "Carbon.txt" with the `carbon-txt` slug and text domain, as required for WordPress.org hosting.
-* Remove the manual `load_plugin_textdomain()` call; WordPress loads translations automatically.
+* Remove the manual `load_plugin_textdomain()` call; WordPress loads translations automatically. Translations are served through translate.wordpress.org and are no longer shipped in the plugin package.
 * Update the "Tested up to" version to 7.1.
 * Validate your domain against the Green Web Foundation's hosted validator automatically after every save — no API key or setup required, with a settings-screen toggle to turn validation off.
 * Remove the per-site Green Web Foundation API key field; the shared key used for validation now ships with the plugin.
-* Document what external validation sends, in the "External validation" section.
+* Expand the documentation of the external call to the Green Web Foundation validator, in the "External services" section: what is sent, when, where, and links to its terms, privacy policy and documentation.
+* Look for an existing `carbon.txt` at the public document root instead of the WordPress install path, so the check also works on sites installed in a subdirectory. Other layouts can override the detected root with the `wp_carbon_txt_public_root` filter.
 * Stop offering the deprecated "web page" document type in the picker; new disclosures start at "sustainability page", and existing "web page" disclosures keep working.
 * Mark required and optional fields in the editor, and report the entries skipped when saving because a required field was missing.
 * Refresh the wording across the settings screen and update the Spanish translation.

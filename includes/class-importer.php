@@ -27,16 +27,48 @@ class Importer {
 	const MAX_FILE_SIZE = 262144; // 256 KB.
 
 	/**
-	 * Path this plugin checks for a pre-existing file.
+	 * Directory the domain root is served from, with a trailing slash.
 	 *
-	 * Note: ABSPATH is not always the true public document root (e.g. some
-	 * subdirectory installs or proxy setups), so this check can miss a file
-	 * that exists elsewhere on the server.
+	 * ABSPATH is where WordPress is installed, which is not necessarily the
+	 * public document root — on a subdirectory install it sits one level
+	 * below it. get_home_path() resolves that difference, which is what makes
+	 * the file checks below work on installs in a subdirectory. Setups where
+	 * the document root can't be detected from inside WordPress (some proxy,
+	 * container or symlinked layouts) can override it with the
+	 * `wp_carbon_txt_public_root` filter.
+	 *
+	 * @return string
+	 */
+	public static function public_root() {
+		if ( ! function_exists( 'get_home_path' ) ) {
+			require_once ABSPATH . 'wp-admin/includes/file.php';
+		}
+
+		// get_home_path() needs SCRIPT_FILENAME to strip the subdirectory a
+		// WordPress install lives in; without it (some CLI and cron contexts)
+		// it can't resolve anything better than ABSPATH.
+		$home_path = isset( $_SERVER['SCRIPT_FILENAME'] )
+			? get_home_path()
+			: ABSPATH;
+
+		/**
+		 * Filters the directory treated as the site's public document root,
+		 * where the existing-file check looks for carbon.txt.
+		 *
+		 * @param string $home_path Absolute path, with a trailing slash.
+		 */
+		$home_path = (string) apply_filters( 'wp_carbon_txt_public_root', $home_path );
+
+		return trailingslashit( $home_path );
+	}
+
+	/**
+	 * Path this plugin checks for a pre-existing file at the domain root.
 	 *
 	 * @return string
 	 */
 	public static function file_path() {
-		return ABSPATH . 'carbon.txt';
+		return self::public_root() . 'carbon.txt';
 	}
 
 	/**
@@ -47,7 +79,7 @@ class Importer {
 	 * @return string
 	 */
 	public static function well_known_file_path() {
-		return ABSPATH . '.well-known/carbon.txt';
+		return self::public_root() . '.well-known/carbon.txt';
 	}
 
 	/**
