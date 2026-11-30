@@ -1,8 +1,7 @@
 # Carbon.txt
 
-A user-friendly WordPress plugin to publish a
-[`carbon.txt`](https://carbontxt.org) file with your organisation's
-sustainability disclosures.
+The offical [`carbon.txt`](https://carbontxt.org) plugin for  WordPress from the [Green Web Foundation](http://www.thegreenwebfoundation.org):
+Easily make your organisation's sustainability disclosures more transparent and discoverable.
 
 `carbon.txt` is a single, recognisable location on any web domain
 (`https://your-site.com/carbon.txt`) for public, machine-readable
