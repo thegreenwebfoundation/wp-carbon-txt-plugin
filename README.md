@@ -1,6 +1,6 @@
 # Carbon.txt
 
-The offical [`carbon.txt`](https://carbontxt.org) plugin for  WordPress from the [Green Web Foundation](http://www.thegreenwebfoundation.org):
+The official [`carbon.txt`](https://carbontxt.org) plugin for WordPress from the [Green Web Foundation](http://www.thegreenwebfoundation.org):
 Easily make your organisation's sustainability disclosures more transparent and discoverable.
 
 `carbon.txt` is a single, recognisable location on any web domain
