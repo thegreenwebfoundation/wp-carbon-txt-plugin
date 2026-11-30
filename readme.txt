@@ -8,7 +8,8 @@ Stable tag: 0.5
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Publish a carbon.txt file with your organisational sustainability disclosures.
+The offical carbon.txt plugin for WordPress from the Green Web Foundation:
+Easily make your organisation's sustainability disclosures more transparent and discoverable.
 
 == Description ==
 
