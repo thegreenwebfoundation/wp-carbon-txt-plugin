@@ -143,6 +143,10 @@ first two.
 They are removed with it. Deactivating keeps them, and you can copy or
 download your file from the settings screen at any time.
 
+== Screenshots ==
+
+1. The settings screen, with the carbon.txt you are about to publish shown beside the form.
+
 == Development ==
 
 This plugin is developed in the open on
