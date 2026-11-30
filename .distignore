@@ -16,6 +16,8 @@ package.json
 package-lock.json
 phpcs.xml.dist
 README.md
+# Listing images live in the SVN /assets directory, never in the release zip.
+/assets
 # Release tooling is repo-only.
 /scripts
 # Translations are served by translate.wordpress.org, not shipped in the zip.

@@ -217,6 +217,9 @@ if [ -n "$junk" ]; then
 	fail "the package contains files that must not ship (translation sources, .DS_Store, archives, VCS metadata, vendor/node tree)"
 fi
 ok "no translation sources, .DS_Store, archives, VCS metadata, node_modules or vendor"
+[ ! -e "$SRC/assets" ] ||
+	fail "assets/ reached the package — listing images belong in the SVN /assets directory, keep /assets in .distignore"
+ok "no listing assets"
 
 [ -f "$SRC/$(basename -- "$MAIN_FILE")" ] ||
 	fail "$(basename -- "$MAIN_FILE") is not at the root of the package (downloads would break)"
