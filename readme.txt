@@ -8,12 +8,12 @@ Stable tag: 0.5
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-The offical carbon.txt plugin for WordPress from the Green Web Foundation:
+The official carbon.txt plugin for WordPress from the Green Web Foundation:
 Easily make your organisation's sustainability disclosures more transparent and discoverable.
 
 == Description ==
 
-The offical carbon.txt plugin for WordPress from the Green Web Foundation:
+The official carbon.txt plugin for WordPress from the Green Web Foundation:
 Easily make your organisation's sustainability disclosures more transparent and discoverable.
 
 `carbon.txt` is a single, recognisable place on your website, at
