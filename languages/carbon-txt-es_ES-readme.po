@@ -1,0 +1,411 @@
+# Translation of Plugins - Carbon.txt - Stable Readme (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Carbon.txt - Stable Readme (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-01 14:20+0100\n"
+"Last-Translator: Nahuai Badiola <nahuai@nbadiola.com>\n"
+"Language-Team: Spanish (Spain)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Carbon.txt - Stable Readme (latest release)\n"
+
+#. Short description.
+#, gp-priority: high
+msgid "The official carbon.txt plugin for WordPress from the Green Web Foundation: Easily disclose your organisation&#039;s sustainability information."
+msgstr "El plugin oficial carbon.txt para WordPress, de la Green Web Foundation: divulga la información de sostenibilidad de tu organización de forma sencilla."
+
+#. Plugin name.
+#, gp-priority: high
+msgid "Carbon.txt"
+msgstr "Carbon.txt"
+
+#. Found in description paragraph.
+msgid ""
+"The official carbon.txt plugin for WordPress from the Green Web Foundation:\n"
+"Easily disclose your organisation's sustainability information for better transparency and discoverability."
+msgstr "El plugin oficial carbon.txt para WordPress, de la Green Web Foundation:\ndivulga la información de sostenibilidad de tu organización para ganar transparencia y visibilidad."
+
+#. Screenshot description.
+msgid "The settings screen, with the carbon.txt you are about to publish shown beside the form."
+msgstr "La pantalla de ajustes, con el carbon.txt que estás a punto de publicar junto al formulario."
+
+#. Found in faq paragraph.
+msgid ""
+"They are removed with it. Deactivating keeps them, and you can copy or\n"
+"download your file from the settings screen at any time."
+msgstr "Se eliminan con él. Si solo lo desactivas, se conservan, y puedes copiar o\ndescargar tu archivo desde la pantalla de ajustes en cualquier momento."
+
+#. Found in faq paragraph.
+msgid ""
+"Usually one of three things. A <code>carbon.txt</code> file already sitting on your\n"
+"server is being served directly, a <code>carbon-txt-location</code> DNS record is\n"
+"delegating discovery elsewhere, or you are on a local or staging domain\n"
+"that isn't publicly reachable. The settings screen warns you about the\n"
+"first two."
+msgstr "Normalmente, una de tres cosas: un archivo <code>carbon.txt</code> que ya está en tu servidor\nse sirve directamente, un registro DNS <code>carbon-txt-location</code> delega el\ndescubrimiento en otro sitio, o estás en un dominio local o de pruebas al que\nno se puede acceder públicamente. La pantalla de ajustes te avisa de los dos\nprimeros casos."
+
+#. Found in faq paragraph.
+msgid ""
+"No. The file is generated when a visitor requests it, and served from your\n"
+"site root. There is nothing to upload and nothing to clean up."
+msgstr "No. El archivo se genera cuando lo solicita un visitante y se sirve desde la\nraíz de tu sitio. No hay nada que subir ni nada que limpiar."
+
+#. Found in faq header.
+msgid "What happens to my disclosures if I delete the plugin?"
+msgstr "¿Qué pasa con mis divulgaciones si borro el plugin?"
+
+#. Found in faq header.
+msgid "Why is my carbon.txt not the one I just saved?"
+msgstr "¿Por qué mi carbon.txt no es el que acabo de guardar?"
+
+#. Found in faq header.
+msgid "Does this plugin create a file on my server?"
+msgstr "¿Este plugin crea un archivo en mi servidor?"
+
+#. Found in installation list item.
+msgid ""
+"Press <strong>Save and publish</strong>. Your <code>carbon.txt</code> is now live at\n"
+"https://your-site.com/carbon.txt."
+msgstr "Pulsa <strong>Guardar y publicar</strong>. Tu <code>carbon.txt</code> ya está publicado en\nhttps://your-site.com/carbon.txt."
+
+#. Found in installation list item.
+msgid "Go to <strong>Settings &gt; Carbon.txt</strong> and add your first disclosure."
+msgstr "Ve a <strong>Ajustes &gt; Carbon.txt</strong> y añade tu primera divulgación."
+
+#. Found in installation list item.
+msgid "Activate the plugin."
+msgstr "Activa el plugin."
+
+#. Found in installation list item.
+msgid ""
+"Upload the plugin to <code>/wp-content/plugins/carbon-txt/</code>, or install the\n"
+"zip from <strong>Plugins &gt; Add New &gt; Upload Plugin</strong> in your dashboard."
+msgstr "Sube el plugin a <code>/wp-content/plugins/carbon-txt/</code> o instala el archivo zip\ndesde <strong>Plugins &gt; Añadir nuevo &gt; Subir plugin</strong> en tu escritorio."
+
+#. Found in description paragraph.
+msgid "The admin app's source lives in <code>src/</code>. Build it with:"
+msgstr "El código de la aplicación de administración está en <code>src/</code>. Compílalo con:"
+
+#. Found in description paragraph.
+msgid ""
+"This plugin is developed in the open on\n"
+"<a href=\"https://github.com/thegreenwebfoundation/wp-carbon-txt-plugin\">GitHub</a>.\n"
+"Bug reports, questions and pull requests are welcome there."
+msgstr "Este plugin se desarrolla en abierto en\n<a href=\"https://github.com/thegreenwebfoundation/wp-carbon-txt-plugin\">GitHub</a>.\nAllí son bienvenidos los informes de fallos, las preguntas y las pull requests."
+
+#. Found in description paragraph.
+msgid "This service is provided by The Green Web Foundation:"
+msgstr "Este servicio lo presta la Green Web Foundation:"
+
+#. Found in description paragraph.
+msgid ""
+"<strong>Where.</strong> From your WordPress server, over HTTPS, to\n"
+"https://carbon-txt-api.greenweb.org/. The validator then fetches\n"
+"    https://your-domain/carbon.txt itself, which is why a passing result tells\n"
+"you the file is publicly readable rather than blocked by a firewall, CAPTCHA\n"
+"or CDN. The Green Web Foundation also uses the aggregate results to measure\n"
+"adoption of the carbon.txt standard."
+msgstr "<strong>Dónde.</strong> Desde tu servidor de WordPress, por HTTPS, a\nhttps://carbon-txt-api.greenweb.org/. Después, el validador solicita por su cuenta\n    https://your-domain/carbon.txt, y por eso un resultado correcto indica que el\narchivo se puede leer públicamente y que no lo bloquea un cortafuegos, un CAPTCHA\nni una CDN. La Green Web Foundation también usa los resultados agregados para\nmedir la adopción del estándar carbon.txt."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>When.</strong> Once per save of this plugin's settings, and only while the\n"
+"\"Validate with the Green Web Foundation after saving\" option is ticked. It\n"
+"is skipped on domains that are not publicly reachable, such as local and\n"
+"staging sites. Untick it in the settings and nothing is sent."
+msgstr "<strong>Cuándo.</strong> Una vez por cada guardado de los ajustes del plugin, y solo mientras\nesté marcada la opción «Valida con la Green Web Foundation después de guardar».\nSe omite en los dominios que no son accesibles públicamente, como los sitios\nlocales y de pruebas. Si la desmarcas en los ajustes, no se envía nada."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>What is sent.</strong> Your site's fully-qualified domain name — for example\n"
+"    example.com — together with the shared API key that identifies this\n"
+"plugin. No file contents, no page content, no visitor or user data, and\n"
+"nothing that identifies you."
+msgstr "<strong>Qué se envía.</strong> El nombre de dominio completo de tu sitio (por ejemplo,\n    example.com) junto con la clave de API compartida que identifica este plugin.\nNo se envía el contenido de ningún archivo ni de ninguna página, ni datos de\nvisitantes o usuarios, ni nada que te identifique."
+
+#. Found in description paragraph.
+msgid ""
+"This plugin connects to the carbon.txt validator API operated by The Green\n"
+"Web Foundation, to check that the carbon.txt file your site publishes can be\n"
+"read from the public web. That check is the only thing it is used for."
+msgstr "Este plugin se conecta a la API del validador de carbon.txt que gestiona la Green\nWeb Foundation, para comprobar que el archivo carbon.txt que publica tu sitio se\npuede leer desde la web pública. Ese es el único uso que se le da."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>Removing the plugin.</strong> Deactivating keeps your disclosures and settings.\n"
+"Deleting the plugin removes them, so the plugin offers to copy or download\n"
+"your file first."
+msgstr "<strong>Borrar el plugin.</strong> Si lo desactivas, se conservan tus divulgaciones y tus ajustes.\nSi borras el plugin, se eliminan, por eso el plugin te ofrece copiar o descargar\ntu archivo antes."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>Validation.</strong> After each save, the plugin asks the Green Web Foundation's\n"
+"hosted validator to check your domain. Their validator fetches your live\n"
+"    carbon.txt from the web, so this needs a publicly reachable site. Local\n"
+"and staging domains are skipped. No key or setup is required, and validation\n"
+"can be switched off from the settings screen. See \"External services\"\n"
+"below for exactly what is sent, and where."
+msgstr "<strong>Validación.</strong> Después de cada guardado, el plugin pide al validador alojado\nde la Green Web Foundation que compruebe tu dominio. Su validador solicita tu\n    carbon.txt publicado desde la web, así que hace falta un sitio accesible\npúblicamente. Los dominios locales y de pruebas se omiten. No hace falta ninguna\nclave ni configuración, y la validación se puede desactivar desde la pantalla de\najustes. Consulta «Servicios externos» más abajo para saber exactamente qué se\nenvía y adónde."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>DNS delegation.</strong> If your domain has a <code>carbon-txt-location</code> TXT record\n"
+"(see https://carbontxt.org/faq), that takes priority over any file this\n"
+"plugin generates. The settings screen warns you when it finds one, so you\n"
+"are not left wondering why your changes seem to have no effect."
+msgstr "<strong>Delegación por DNS.</strong> Si tu dominio tiene un registro TXT <code>carbon-txt-location</code>\n(consulta https://carbontxt.org/faq), ese registro tiene prioridad sobre cualquier\narchivo que genere este plugin. La pantalla de ajustes te avisa cuando encuentra\nuno, para que no te preguntes por qué tus cambios parecen no tener efecto."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>An existing file on your server.</strong> If a <code>carbon.txt</code> already exists at\n"
+"your domain root or at <code>/.well-known/carbon.txt</code>, the settings screen\n"
+"warns you: your web server may keep serving that file instead of the one\n"
+"this plugin generates. You can import the disclosures it finds, and the old\n"
+"file is then permanently deleted once you save."
+msgstr "<strong>Un archivo que ya está en tu servidor.</strong> Si ya existe un <code>carbon.txt</code> en la\nraíz de tu dominio o en <code>/.well-known/carbon.txt</code>, la pantalla de ajustes te\navisa: puede que tu servidor web siga sirviendo ese archivo en lugar del que\ngenera este plugin. Puedes importar las divulgaciones que encuentre, y el archivo\nantiguo se borra definitivamente en cuanto guardas."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>The file itself.</strong> It is generated on request from your settings and\n"
+"cached, so there is no physical file to manage and it survives deploys. It\n"
+"is served from your site root even with plain permalinks. Every save\n"
+"re-stamps the <code>last_updated</code> date."
+msgstr "<strong>El archivo en sí.</strong> Se genera cuando se solicita, a partir de tus ajustes, y se\nguarda en caché, así que no hay ningún archivo físico que gestionar y sobrevive a\nlos despliegues. Se sirve desde la raíz de tu sitio incluso con enlaces\npermanentes simples. Cada guardado actualiza la fecha <code>last_updated</code>."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>Certifications.</strong> Each certification you list gets an id generated from\n"
+"its title, and your disclosures reference that id. Only complete\n"
+"certifications appear in the list you can choose from, so a half-finished\n"
+"one never shows up as a blank entry."
+msgstr "<strong>Certificaciones.</strong> Cada certificación que añadas recibe un id generado a partir\nde su título, y tus divulgaciones hacen referencia a ese id. En la lista para\nelegir solo aparecen las certificaciones completas, así que una a medio terminar\nnunca aparece como una entrada en blanco."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>Required fields.</strong> A disclosure needs a URL, and a certification needs a\n"
+"title and a URL. Anything still missing one of those is skipped when you\n"
+"save. The editor marks every field as required or optional, and tells you\n"
+"what was left out."
+msgstr "<strong>Campos obligatorios.</strong> Una divulgación necesita una URL, y una certificación\nnecesita un título y una URL. Lo que siga sin uno de esos datos se omite al\nguardar. El editor marca cada campo como obligatorio u opcional, y te dice qué\nse ha quedado fuera."
+
+#. Found in description paragraph.
+msgid ""
+"<strong>Document types.</strong> The picker offers the document types the <code>carbon.txt</code>\n"
+"syntax defines. The Green Web Foundation has deprecated the \"web page\"\n"
+"type in favour of \"sustainability page\", so it is no longer offered, and\n"
+"new disclosures start at \"sustainability page\". Disclosures that already\n"
+"use \"web page\" keep working. They are labelled as deprecated in the editor,\n"
+"so you can move them on when you get the chance."
+msgstr "<strong>Tipos de documento.</strong> El selector ofrece los tipos de documento que define la\nsintaxis de <code>carbon.txt</code>. La Green Web Foundation ha dejado obsoleto el tipo\n«página web» en favor de «página de sostenibilidad», así que ya no se ofrece y las\ndivulgaciones nuevas empiezan en «página de sostenibilidad». Las divulgaciones que\nya usan «página web» siguen funcionando. En el editor aparecen marcadas como\nobsoletas, para que las actualices cuando puedas."
+
+#. Found in description paragraph.
+msgid "<strong>What you can do with it:</strong>"
+msgstr "<strong>Qué puedes hacer con él:</strong>"
+
+#. Found in description paragraph.
+msgid ""
+"This plugin builds that file for you. You describe your disclosures (the\n"
+"public documents where you report your sustainability data) and the plugin\n"
+"turns them into a valid <code>carbon.txt</code>, served straight from your site."
+msgstr "Este plugin crea ese archivo por ti. Tú describes tus divulgaciones (los documentos\npúblicos donde publicas tus datos de sostenibilidad) y el plugin los convierte en\nun <code>carbon.txt</code> válido, que se sirve directamente desde tu sitio."
+
+#. Found in description paragraph.
+msgid ""
+"The <code>carbon.txt</code> file is a single, recognisable place on your website, at\n"
+"https://your-site.com/carbon.txt, where anyone can find out what your\n"
+"organisation publishes about its own environmental impact."
+msgstr "El archivo <code>carbon.txt</code> es un lugar único y reconocible en tu sitio web, en\nhttps://your-site.com/carbon.txt, donde cualquiera puede consultar qué publica tu\norganización sobre su propio impacto ambiental."
+
+#. Found in description list item.
+msgid "Service documentation: https://developers.thegreenwebfoundation.org/api/carbon-txt/"
+msgstr "Documentación del servicio: https://developers.thegreenwebfoundation.org/api/carbon-txt/"
+
+#. Found in description list item.
+msgid "Privacy policy: https://www.thegreenwebfoundation.org/privacy-statement/"
+msgstr "Política de privacidad: https://www.thegreenwebfoundation.org/privacy-statement/"
+
+#. Found in description list item.
+msgid ""
+"Terms of use and API usage conditions:\n"
+"https://developers.thegreenwebfoundation.org/api/carbon-txt/overview/"
+msgstr "Términos de uso y condiciones de uso de la API:\nhttps://developers.thegreenwebfoundation.org/api/carbon-txt/overview/"
+
+#. Found in description list item.
+msgid ""
+"<strong>Keep a copy.</strong> Your disclosures stay saved when you deactivate the\n"
+"plugin, and you can copy or download them at any time."
+msgstr "<strong>Conserva una copia.</strong> Tus divulgaciones se guardan al desactivar el plugin, y\npuedes copiarlas o descargarlas en cualquier momento."
+
+#. Found in description list item.
+msgid ""
+"<strong>Start from what you already have.</strong> If a <code>carbon.txt</code> already exists on\n"
+"your server, the plugin can read it and offer to import what it finds."
+msgstr "<strong>Empieza por lo que ya tienes.</strong> Si ya existe un <code>carbon.txt</code> en tu servidor,\nel plugin puede leerlo y ofrecerte importar lo que encuentre."
+
+#. Found in description list item.
+msgid ""
+"<strong>Preview before you publish.</strong> The settings screen shows the exact file\n"
+"that will be served, so you always know what visitors will get."
+msgstr "<strong>Previsualiza antes de publicar.</strong> La pantalla de ajustes muestra el archivo\nexacto que se va a servir, así que siempre sabes qué van a recibir los visitantes."
+
+#. Found in description list item.
+msgid ""
+"<strong>Record your certifications.</strong> If your organisation holds a\n"
+"certification (a B Corp, an ecolabel, an ISO standard), list it once and\n"
+"link your disclosures to it."
+msgstr "<strong>Registra tus certificaciones.</strong> Si tu organización tiene una certificación (una\nB Corp, una ecoetiqueta, una norma ISO), añádela una vez y enlaza tus\ndivulgaciones con ella."
+
+#. Found in description list item.
+msgid ""
+"<strong>Point at any document.</strong> Paste a URL, pick one of your published pages,\n"
+"or choose a file from your media library."
+msgstr "<strong>Apunta a cualquier documento.</strong> Pega una URL, elige una de tus páginas publicadas\no selecciona un archivo de tu biblioteca de medios."
+
+#. Found in description list item.
+msgid ""
+"<strong>Add your disclosures.</strong> One or more links to the documents that back\n"
+"up your claims: your annual report, your sustainability page, a\n"
+"certificate, and so on. Each one gets a document type, so readers know\n"
+"what they are looking at."
+msgstr "<strong>Añade tus divulgaciones.</strong> Uno o varios enlaces a los documentos que respaldan lo\nque afirmas: tu memoria anual, tu página de sostenibilidad, un certificado, etc.\nCada uno recibe un tipo de documento, para que quien lo lea sepa qué está viendo."
+
+#. Found in description header.
+msgid "Development"
+msgstr "Desarrollo"
+
+#. Found in description header.
+msgid "External services"
+msgstr "Servicios externos"
+
+#. Found in description header.
+msgid "How it works"
+msgstr "Cómo funciona"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add a Settings link on the Plugins screen and redirect to the settings page after activating the plugin on its own."
+msgstr "Añadir un enlace a Ajustes en la pantalla de Plugins y redirigir a la página de ajustes al activar el plugin por sí solo."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Live preview and /carbon.txt endpoint."
+msgstr "Vista previa en vivo y punto de conexión /carbon.txt."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Multiple organisational disclosures, each with a document type, a URL or page, and an optional title and valid-until date."
+msgstr "Varias divulgaciones de la organización, cada una con un tipo de documento, una URL o página, y un título y una fecha de validez opcionales."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Offer to rename an existing file aside as a dated backup (never deleted) once settings have been saved."
+msgstr "Ofrecer renombrar un archivo existente como copia de seguridad con fecha (nunca se borra) una vez guardados los ajustes."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Detect a carbon.txt file already on the server, warn that the web server may keep serving it directly, and offer to import disclosures found in it."
+msgstr "Detectar un archivo carbon.txt que ya está en el servidor, avisar de que el servidor web puede seguir sirviéndolo directamente y ofrecer importar las divulgaciones que contenga."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Remember the selected page or file by ID, so revisiting a disclosure shows the same selection instead of falling back to a plain URL."
+msgstr "Recordar la página o el archivo seleccionado por su ID, para que al volver a una divulgación se muestre la misma selección en lugar de recurrir a una URL simple."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add a media library file picker as a third way to point a disclosure at a URL, alongside pasting one or selecting a page."
+msgstr "Añadir un selector de archivos de la biblioteca de medios como tercera forma de apuntar una divulgación a una URL, junto con pegar una o seleccionar una página."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Detect a <code>carbon-txt-location</code> DNS TXT delegation record on your domain and warn that it takes priority over this plugin's output."
+msgstr "Detectar un registro de delegación DNS TXT <code>carbon-txt-location</code> en tu dominio y avisar de que tiene prioridad sobre lo que genera este plugin."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add a \"Keep a copy\" section to copy your disclosures to the clipboard or download them as a file before deactivating or deleting the plugin."
+msgstr "Añadir una sección «Conserva una copia» para copiar tus divulgaciones al portapapeles o descargarlas como archivo antes de desactivar o borrar el plugin."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Permanently delete an imported file once its disclosures have been saved, instead of renaming it aside."
+msgstr "Borrar definitivamente un archivo importado en cuanto se guardan sus divulgaciones, en lugar de renombrarlo."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Check the well-known location (<code>/.well-known/carbon.txt</code>) for an existing file, with the same import and cleanup tools already offered for the domain root."
+msgstr "Comprobar la ubicación well-known (<code>/.well-known/carbon.txt</code>) por si ya hay un archivo, con las mismas herramientas de importación y limpieza que ya se ofrecían para la raíz del dominio."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Offer to export your disclosures before deactivating the plugin, and collapse the settings-page backup section by default."
+msgstr "Ofrecer exportar tus divulgaciones antes de desactivar el plugin y plegar por defecto la sección de copia de seguridad de la página de ajustes."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Skip WordPress's canonical redirect for <code>/carbon.txt</code> so the file isn't redirected away from its expected path."
+msgstr "Omitir la redirección canónica de WordPress para <code>/carbon.txt</code>, para que el archivo no se redirija fuera de su ruta esperada."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Support additional carbon.txt spec versions via a per-version document-type table, and add an optional <code>domain</code> field to disclosures."
+msgstr "Admitir versiones adicionales de la especificación carbon.txt mediante una tabla de tipos de documento por versión, y añadir un campo <code>domain</code> opcional a las divulgaciones."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Add an optional Green Web Foundation API key field: after each save, the plugin asks the Green Web Foundation's hosted validator to validate your domain (publicly reachable domains only)."
+msgstr "Añadir un campo opcional para la clave de API de la Green Web Foundation: después de cada guardado, el plugin pide al validador alojado de la Green Web Foundation que valide tu dominio (solo dominios accesibles públicamente)."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Refresh the wording across the settings screen and update the Spanish translation."
+msgstr "Renovar los textos de la pantalla de ajustes y actualizar la traducción al español."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Mark required and optional fields in the editor, and report the entries skipped when saving because a required field was missing."
+msgstr "Marcar los campos obligatorios y opcionales en el editor e indicar las entradas omitidas al guardar por falta de un campo obligatorio."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Stop offering the deprecated \"web page\" document type in the picker; new disclosures start at \"sustainability page\", and existing \"web page\" disclosures keep working."
+msgstr "Dejar de ofrecer en el selector el tipo de documento «página web», ya obsoleto: las divulgaciones nuevas empiezan en «página de sostenibilidad» y las que ya usan «página web» siguen funcionando."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Look for an existing <code>carbon.txt</code> at the public document root instead of the WordPress install path, so the check also works on sites installed in a subdirectory. Other layouts can override the detected root with the <code>wp_carbon_txt_public_root</code> filter."
+msgstr "Buscar un <code>carbon.txt</code> existente en la raíz pública del documento en lugar de en la ruta de instalación de WordPress, para que la comprobación funcione también en sitios instalados en un subdirectorio. Otras estructuras pueden anular la raíz detectada con el filtro <code>wp_carbon_txt_public_root</code>."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Expand the documentation of the external call to the Green Web Foundation validator, in the \"External services\" section: what is sent, when, where, and links to its terms, privacy policy and documentation."
+msgstr "Ampliar la documentación de la llamada externa al validador de la Green Web Foundation en la sección «Servicios externos»: qué se envía, cuándo, adónde y enlaces a sus términos, su política de privacidad y su documentación."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Remove the per-site Green Web Foundation API key field; the shared key used for validation now ships with the plugin."
+msgstr "Quitar el campo de clave de API de la Green Web Foundation por sitio; la clave compartida que se usa para la validación ahora se incluye con el plugin."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Validate your domain against the Green Web Foundation's hosted validator automatically after every save — no API key or setup required, with a settings-screen toggle to turn validation off."
+msgstr "Validar tu dominio automáticamente con el validador alojado de la Green Web Foundation después de cada guardado, sin clave de API ni configuración, con una opción en la pantalla de ajustes para desactivar la validación."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Update the \"Tested up to\" version to 7.1."
+msgstr "Actualizar la versión «Tested up to» a 7.1."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Remove the manual <code>load_plugin_textdomain()</code> call; WordPress loads translations automatically. Translations are served through translate.wordpress.org and are no longer shipped in the plugin package."
+msgstr "Quitar la llamada manual a <code>load_plugin_textdomain()</code>; WordPress carga las traducciones automáticamente. Las traducciones se sirven desde translate.wordpress.org y ya no se incluyen en el paquete del plugin."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Rename the plugin to \"Carbon.txt\" with the <code>carbon-txt</code> slug and text domain, as required for WordPress.org hosting."
+msgstr "Renombrar el plugin a «Carbon.txt» con el slug y el dominio de texto <code>carbon-txt</code>, como exige el alojamiento en WordPress.org."
