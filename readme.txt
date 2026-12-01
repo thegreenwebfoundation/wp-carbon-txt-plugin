@@ -16,7 +16,7 @@ Easily make your organisation's sustainability disclosures more transparent and 
 The official carbon.txt plugin for WordPress from the Green Web Foundation:
 Easily make your organisation's sustainability disclosures more transparent and discoverable.
 
-`carbon.txt` is a single, recognisable place on your website, at
+The `carbon.txt` file is a single, recognisable place on your website, at
 https://your-site.com/carbon.txt, where anyone can find out what your
 organisation publishes about its own environmental impact.
 
